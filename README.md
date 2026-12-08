@@ -1,7 +1,7 @@
 Code for the paper "On equitable scoring functions and optimal forecasting behaviour".
 
 See:
-- crossing_points.ipynb for code for Figures 1 and 2 and Table 3
+- crossing_points.ipynb for code for Figures 1 and 2 and Table 2
 - simplex.ipynb for code for Figure 3
 - experiment1.ipynb for code for Figure 4
 - experiment2.ipynb for code for Figure 5
